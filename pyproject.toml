@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "flight-ticket-mcp-server"
+name = "iflow-mcp_flight-ticket-mcp-server"
 version = "1.0.1"
 description = "一个基于模型上下文协议(MCP)的航空机票查询和管理服务器"
 authors = [
